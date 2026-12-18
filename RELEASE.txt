@@ -1,0 +1,28 @@
+SYSTEM X   |   RELEASE RECORD
+18 December 2026
+
+Deployment status   Succeeded
+Audience            Owner only
+Application         https://system-x-zones-7q3m.tanishkgupta0823.chatgpt.site
+Git remote          https://git.chatgpt-team.site/1696a112-7904-4a70-9305-7fa5b31b908b/appgprj_6b251b214b8481919c13d7b237973b08.git
+Base commit         1187ab742fad25ae6fe7423cf01bd94024acbdb3
+
+The remote requires authorization. The private deployment serves the base commit.
+This reviewed source copy includes a CSS adjustment to increase the contrast
+of the Zone B label from 4.08 to 5.39 against its background. The original
+API, data model, dashboard behaviour and summary are unchanged.
+Use README.md for startup and DEPLOYMENT.md for the verification pipeline.
+
+Verified on the host
+  Access gate requires sign-in. Only the owner has access.
+  D1 binding DB contains batches, movements, products, stock and zones.
+
+Verified locally in the reviewed copy
+  UI, HTTP and D1 integration passed. Desktop, phone and tablet layouts were checked on the base version.
+  26 automated tests passed. Results are in evidence/verified-tests.txt.
+  Repeat load metrics are in evidence/verified-benchmark.json.
+  The executive summary describes the original run in evidence/benchmark.json.
+  The repeat run also reconciled 720 movements with zero failed requests.
+  A separate concurrency check submitted 24 transfers against 18 available
+  units. Exactly 18 committed and six were declined, preserving stock.
+  No performance tests were run against the private hosted database.

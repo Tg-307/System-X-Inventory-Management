@@ -1,0 +1,56 @@
+✔ schema enforces foreign keys and stock limits (518.87268ms)
+✔ ready probe, unknown paths and wrong methods (43.214506ms)
+✔ write can initialize an empty deployment (223.118319ms)
+✔ read-through cache, initial counts and UI filters (60.974336ms)
+✔ idempotency preserves exactly one change and rejects a reused key with a new meaning (239.565142ms)
+✔ later underflow rolls back earlier updates and audit rows (96.462722ms)
+✔ a different isolate invalidates the previous snapshot through the revision (60.565435ms)
+✔ simultaneous retries commit once (241.497049ms)
+✔ zero, non-integers, fabricated product and zone IDs and unrecognized fields are rejected (0.537276ms)
+✔ invalid text, missing JSON, cross-origin, media and byte limits (1.757183ms)
+✔ unexpected database errors stay private (27.634869ms)
+✔ every Drizzle column matches the installed SQL migration (506.110872ms)
+✔ the framework adapter binds both request methods to the sandbox (14.512237ms)
+✔ built React shell provides semantic inventory controls (664.234753ms)
+✔ concurrent cold reads seed once and the next read hits cache (66.932275ms)
+✔ built POST route commits a full batch and returns its receipt (41.88722ms)
+✔ React layout, totals, pagination and sorting (623.51245ms)
+✔ zone, status, search, clear filters and export (151.490921ms)
+✔ modal handles invalid quantities, add/remove and transactional edits (148.517775ms)
+✔ retry after uncertainty reuses the original batch ID (39.525194ms)
+✔ dialog cancellation, single line and reconnect (181.62315ms)
+✔ movement direction, CSV export and return to stock (52.214308ms)
+✔ a late response cannot overwrite a newer refresh (22.689784ms)
+✔ a transient success message clears automatically (38.488077ms)
+✔ an outstanding write ignores a second submission (28.348741ms)
+✔ first load offline, then recovery with healthy stock (51.622572ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 6078.932517
+ℹ start of coverage report
+ℹ -----------------------------------------------------------------
+ℹ file             | line % | branch % | funcs % | uncovered lines
+ℹ -----------------------------------------------------------------
+ℹ app              |        |          |         | 
+ℹ  api             |        |          |         | 
+ℹ   [action]       |        |          |         | 
+ℹ    route.ts      | 100.00 |   100.00 |  100.00 | 
+ℹ core             |        |          |         | 
+ℹ  api.mjs         | 100.00 |   100.00 |  100.00 | 
+ℹ  inventory.mjs   | 100.00 |   100.00 |  100.00 | 
+ℹ coverage         |        |          |         | 
+ℹ  Batch.mjs       | 100.00 |   100.00 |  100.00 | 
+ℹ  Facility.mjs    | 100.00 |   100.00 |  100.00 | 
+ℹ  layout.mjs      | 100.00 |   100.00 |  100.00 | 
+ℹ  page.mjs        | 100.00 |   100.00 |  100.00 | 
+ℹ db               |        |          |         | 
+ℹ  schema.ts       | 100.00 |   100.00 |  100.00 | 
+ℹ -----------------------------------------------------------------
+ℹ all files        | 100.00 |   100.00 |  100.00 | 
+ℹ -----------------------------------------------------------------
+ℹ end of coverage report

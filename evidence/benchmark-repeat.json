@@ -1,0 +1,27 @@
+{
+  "runtime": "v24.24.0",
+  "environment": "Local HTTP, production Worker bundle, Miniflare D1",
+  "concurrentClients": 20,
+  "roundsPerClient": 12,
+  "recordsPerBatch": 3,
+  "writeSeconds": 0.639,
+  "batchesPerSecond": 375.58,
+  "post": {
+    "requests": 240,
+    "p50_ms": 50.09,
+    "p95_ms": 62.4,
+    "p99_ms": 73.35,
+    "max_ms": 73.85
+  },
+  "warmGet": {
+    "requests": 120,
+    "p50_ms": 45.17,
+    "p95_ms": 289.9,
+    "p99_ms": 291.5,
+    "max_ms": 291.67
+  },
+  "hits": 120,
+  "errors": [],
+  "recordedMovements": 720,
+  "reconciled": true
+}
